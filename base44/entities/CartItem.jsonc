@@ -1,0 +1,30 @@
+{
+  "name": "CartItem",
+  "type": "object",
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Reference to product"
+    },
+    "product_name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "number"
+    },
+    "quantity": {
+      "type": "number",
+      "default": 1
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Anonymous cart session"
+    }
+  },
+  "required": [
+    "product_id",
+    "product_name",
+    "price",
+    "quantity"
+  ]
+}

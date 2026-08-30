@@ -1,0 +1,67 @@
+{
+  "name": "Product",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Product name"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly product identifier"
+    },
+    "price": {
+      "type": "number",
+      "description": "Product price in USD"
+    },
+    "short_description": {
+      "type": "string",
+      "description": "Brief product description for cards"
+    },
+    "intro": {
+      "type": "string",
+      "description": "1-2 sentence intro for product page"
+    },
+    "whats_in_box": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of items included"
+    },
+    "perfect_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Use cases"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "kits",
+        "extensions",
+        "bundles"
+      ],
+      "description": "Product category"
+    },
+    "image_urls": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Product image URLs (supports multiple images)"
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Show on home page"
+    }
+  },
+  "required": [
+    "name",
+    "slug",
+    "price",
+    "short_description"
+  ]
+}
